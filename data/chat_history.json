@@ -1,0 +1,42 @@
+[
+  {
+    "role": "user",
+    "content": "What is the outstanding balance and next EMI date for loan L-789012?"
+  },
+  {
+    "role": "assistant",
+    "content": "| Outstanding Balance | Next EMI Date |\n|---|---|\n| *****0000 | 2026-05-05 |\n\nSources: SQL results"
+  },
+  {
+    "role": "user",
+    "content": "what is the interest rate?"
+  },
+  {
+    "role": "assistant",
+    "content": "Not found in the uploaded documents.\n\nThe uploaded document only provides product-level interest rate ranges, not the specific interest rate for loan **L-789012**. For example:\n- Personal loan rates range from **10.00% - 17.00% p.a.** depending on customer segment. Source: **KB_Smart_Banking.pdf**\n- Loan against FD rate is **FD rate + 2.00% p.a.** Source: **KB_Smart_Banking.pdf**"
+  },
+  {
+    "role": "user",
+    "content": "Show me all active FDs for account 1345367"
+  },
+  {
+    "role": "assistant",
+    "content": "Here are the active fixed deposits for account 1345367:\n\n| FD Number | Principal Amount | Interest Rate (%) | Start Date | Maturity Date | Tenure (Days) | Status |\n|---|---:|---:|---|---|---:|---|\n| FD**1001 | ****0000 | 7.25 | 2025-02-18 | 2027-02-18 | 730 | active |\n| FD**1002 | ***0000 | 7.10 | 2026-01-01 | 2027-01-01 | 365 | active |\n\nSources: SQL results"
+  },
+  {
+    "role": "user",
+    "content": "at what age loan will get matured?"
+  },
+  {
+    "role": "assistant",
+    "content": "The loan must mature by the following maximum age, depending on borrower type:\n\n- **Salaried:** up to **70 years** at loan maturity  \n- **Self-employed:** up to **65 years** at loan maturity  \n\nThere is also one section stating the borrower’s age at loan maturity should **not exceed 70 years**. Source: **KB_Smart_Banking.pdf**"
+  },
+  {
+    "role": "user",
+    "content": "Customers may escalate complaints through ?"
+  },
+  {
+    "role": "assistant",
+    "content": "Customers may escalate complaints through these channels:\n\n1. **Branch Manager** — resolution within **7 working days**  \n2. **Nodal Officer** — **nodal.officer@northstarbank.in** — resolution within **15 working days**  \n3. **Banking Ombudsman** — under the **RBI Ombudsman Scheme, 2021** if not resolved within **30 days**  \n\nSource: **KB_Smart_Banking.pdf**"
+  }
+]
